@@ -32,8 +32,6 @@ Metadata is stored in a JSON file, and uploaded images are saved to the server's
 
 ## Screenshots
 
-## Screenshots
-
 **Upload Form**
 ![Upload page](Screenshots/Upload_page.png)
 

@@ -1,0 +1,14 @@
+﻿@page
+@model ImageLibrary.Pages.GalleryModel
+
+<h1>Gallery</h1>
+
+<div class="gallery-container">
+@foreach (var image in Model.Images)
+{
+    <div class="gallery-item">
+        <p>@image.Title</p>
+        <img src="/uploads/@image.FileName" alt="@image.Title" />
+    </div>
+}
+</div>

@@ -1,0 +1,20 @@
+﻿@page
+@model ImageLibrary.Pages.UploadModel
+
+<h1>Upload Image</h1>
+
+@if (!string.IsNullOrEmpty(Model.Message))
+{
+    <p>@Model.Message</p>
+}
+<div class="upload-form">
+    <form method="post" enctype="multipart/form-data">
+        <label for="title">Title:</label>
+        <input type="text" id="title" asp-for="Title" required />
+        <br />
+        <label for="file">Image file (.jpg/.png, max 2MB):</label>
+        <input type="file" id="file" asp-for="UploadFile" required />
+        <br />
+        <button type="submit">Upload</button>
+    </form>
+</div>

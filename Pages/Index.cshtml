@@ -1,0 +1,14 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Image Library</h1>
+    <p>A simple ASP.NET Core Razor Pages app for uploading and viewing images.</p>
+    <p>
+        <a asp-page="/Upload">Upload an Image</a> |
+        <a asp-page="/Gallery">View Gallery</a>
+    </p>
+</div>
